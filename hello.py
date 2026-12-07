@@ -1,0 +1,1 @@
+print("Hello! I am on a journey to learn AI along with python basics")
