@@ -1,10 +1,29 @@
 # Python for C# Developers: A Hands-On Learning Journey
 
+![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)
+![VS Code](https://img.shields.io/badge/Editor-VS%20Code-007ACC?logo=visualstudiocode&logoColor=white)
+![Background](https://img.shields.io/badge/Coming%20from-C%23-239120?logo=csharp&logoColor=white)
+![Goal](https://img.shields.io/badge/Goal-AI%20Engineer-8A2BE2)
+![Style](https://img.shields.io/badge/Learning%20style-Hands--on-orange)
+![Status](https://img.shields.io/badge/Status-In%20progress-yellow)
+![Last commit](https://img.shields.io/github/last-commit/thakwanigovindsdlc/ai-engineer-journey)
+
 Practice code and notes from a C# developer learning Python on the way to becoming an AI engineer.
 
 The approach: **no heavy theory**. Build small programs, break them on purpose, read the errors, and
 learn each idea in plain words before using the official jargon. The goal is to reach real AI
 proof-of-concept projects as fast as possible.
+
+---
+
+## ⚡ Quick links
+
+| Link | What you'll find |
+|---|---|
+| 🗺️ **[C# → Python cheat sheet](CSHARP_TO_PYTHON.md)** | Side-by-side equivalents for every C# habit |
+| 🛠️ [Setup from zero](#setup-from-zero-windows) | Python, VS Code, virtual environment |
+| 🧯 [Common problems](#common-problems-and-fixes) | Fixes for the errors we hit along the way |
+| 🚀 [Next: Project 1](#next-project-1-talking-to-an-ai-model-from-your-own-code) | Talking to an AI model from your own code |
 
 ---
 
@@ -153,9 +172,3 @@ What you'll need:
 - Never upload it to GitHub, paste it in screenshots, or share it in chats.
 - Keep it in an environment variable, or in a `.env` file that is listed in `.gitignore`.
 - If a key is ever exposed, delete it in the provider's console and create a new one.
-
----
-
-## Cheat sheet
-
-Coming from C#? See [`CSHARP_TO_PYTHON.md`](CSHARP_TO_PYTHON.md) for side-by-side equivalents.
