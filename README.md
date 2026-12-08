@@ -6,7 +6,6 @@
 ![Goal](https://img.shields.io/badge/Goal-AI%20Engineer-8A2BE2)
 ![Style](https://img.shields.io/badge/Learning%20style-Hands--on-orange)
 ![Status](https://img.shields.io/badge/Status-In%20progress-yellow)
-![Last commit](https://img.shields.io/github/last-commit/thakwanigovindsdlc/ai-engineer-journey)
 
 Practice code and notes from a C# developer learning Python on the way to becoming an AI engineer.
 
